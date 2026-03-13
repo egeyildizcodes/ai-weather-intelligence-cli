@@ -1,0 +1,25 @@
+{
+  "name": "ai-weather-intelligence-cli",
+  "version": "1.0.0",
+  "description": "AI-style weather intelligence CLI that analyzes forecast data and generates smart activity recommendations.",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js"
+  },
+  "keywords": [
+    "weather",
+    "forecast",
+    "cli",
+    "javascript",
+    "open-meteo",
+    "analysis",
+    "ai"
+  ],
+  "author": "Ege Hamza Yıldız",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
